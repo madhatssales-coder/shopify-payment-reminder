@@ -1,0 +1,13 @@
+# Node dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Database file (SQLite)
+backend/routes/reminders.db
+
+# OS files
+.DS_Store
+Thumbs.db
+npm-debug.log
